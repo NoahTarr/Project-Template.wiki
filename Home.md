@@ -1,10 +1,14 @@
 # General
-* Homepage: Link to project website if you have one.
-* Getting Started: Link to getting started wiki page to get people on boarded.
-* Any other general info...
+* Homepage: Link to homepage
+* Wiki: Link to wiki
 
 ## About
-A little about your project.
-  
-## The Team  
-LIST TEAM MEMBERS
+A description of your project
+
+## The Team
+A list of your team members   
+
+**Persons Name**   
+*Major*: major   
+*School*: school attending if applicable   
+*LinkedIn*: Link to persons linked in   
