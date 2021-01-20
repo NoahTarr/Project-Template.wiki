@@ -1,4 +1,3 @@
-# Branches  
 This section provides definitions and workflow information regarding the development branch workflow and the deployment branches.
 
 
